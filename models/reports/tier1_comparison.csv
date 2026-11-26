@@ -1,0 +1,5 @@
+model,cv_recall,accuracy,precision,recall,f1,roc_auc
+Logistic Regression,0.848,0.853,0.728,0.865,0.79,0.915
+Random Forest,0.749,0.873,0.784,0.833,0.808,0.901
+XGBoost,0.822,0.863,0.752,0.854,0.8,0.903
+SVM (RBF),0.806,0.88,0.806,0.823,0.814,0.903
